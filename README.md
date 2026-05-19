@@ -2,6 +2,9 @@
 
 A complete Machine Learning project that analyzes student academic performance and predicts performance categories using multiple ML models.
 
+## Live Demo👉
+https://studentperformanceanalysis-brfrbyucrljaz9appdt7mv7.streamlit.app/
+
 ## 📁 Project Structure
 
 ```
